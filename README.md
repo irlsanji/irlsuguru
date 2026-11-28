@@ -1,16 +1,17 @@
-![](https://64.media.tumblr.com/a6fee5c13ccddca207bfbd0e798b1502/f8c2352490da7bc5-1e/s2048x3072/5ed1849c16cf749274eea4f21548eaccc1aeaa49.pnj)
-![](https://64.media.tumblr.com/77185dc7024c1dec14f26497c5134a90/ceb409fe516d3f86-7c/s2048x3072/a20b65d3fda4a2ad53d128e2b65f850881f57d14.pnj)
+![](https://64.media.tumblr.com/376fa3a809414df93f9e38ef572e8027/6b4dbd627e370819-68/s1280x1920/0830236e56523c1fcc7b7491216c57d5e19131f8.pnj)
+![](https://64.media.tumblr.com/1a45e0f0c6cb966764d603e7c9425294/6591149b824a3945-dc/s2048x3072/070da82b1d7bc8040b66d937f0bc0b8b4ed1f66e.pnj)
 <h1 align="center">  Mozart  </h1> 
-<p align="center"> 20 // sx261 ESFP 
-<p align="center"> IRL Suguru Geto ^_^ 
+<p align="center"> 20 // Sx261 ESFP 
+<p align="center"> IRL Geto [JJK] , Wizzy [KoM] , Shinji [BLCH] , + ASK!
   
-![](https://64.media.tumblr.com/359b4a740cbb7a73a13ab9407bd1d8bc/016bc4cee07aa61b-9a/s2048x3072/eb1b0e42c802bc45e746e7277dac84f285bfc102.pnj)
+![](https://64.media.tumblr.com/0ebd6ad54d3c5257b1d3ee08b89d87a0/3c82bac22094e1b9-f8/s2048x3072/12c82b95e7df706ffa35649824107145937b99a7.pnj)
 <h1 align="center"> BYI + Interests </h1> 
 <p align="center"> I'm a friendly and talkative person, although I am not great at starting conversations
+<p align="center"> Before we talk you should know I have BPD & Schizophrenia. So there are things I may do or say that may potentially upset you which I will not do on purpose, and it also means my personality is very 50/50 at times.
 <p align="center"> I'm into; JJK, BLEACH, Afk Journey, Minecraft, UtDr
 <p align="center"> Happy to play Roblox, Minecraft, VrChat, Ponytown, Anything. just let me know if you'd like to
   
-![](https://64.media.tumblr.com/c3310825ff91dbb12ddb2da879f7b685/53460eb827122b25-f5/s1280x1920/d33281a96ec66aa0b031745170a97f49227d33b3.pnj)
+![](https://64.media.tumblr.com/6980faadcf082cdb44ee3ebca653f5ca/b94b15978798ac44-d6/s2048x3072/f434948cb7c4d0650a441e333d84f3bf1dc837c6.pnj)
 
 <h1 align="center"> DNI - I TAKE IT SERIOUSLY  </h1> 
 <p align="center"> MINORS DO NOT INT. I AM TWENTY.
@@ -22,5 +23,5 @@
 <p align="center"> Joke about Rape, Sexual Assault, Lolis & Shotas, Shotacons & Lolicons, Joke about Csam
 <p align="center"> Joke about Abusing Animals (To the extreme. eg; Im going to skin/fuck my pet)
 
-![](https://64.media.tumblr.com/b22238ed7c83f6f61ffc842b32e67709/53460eb827122b25-f9/s2048x3072/49bf912160808eebef5ce011e50c864c2ede9b80.pnj)
-![](https://64.media.tumblr.com/20c0d6b645dd120a7182f6b9b29144e8/7e0fa035d7a29a04-d5/s2048x3072/fd78824bf5c826021fa927dc20a2784e9af3a7df.pnj)
+![](https://64.media.tumblr.com/3d6b6df40c2c145366367c7244edcbb2/6a7ef28e180437b2-d5/s1280x1920/b45d5dca0d43320a8257b96a0afb388cc1f71427.pnj)
+![](https://64.media.tumblr.com/1465858d7c292e98e94517f7f12ce804/491870a3ba05397e-1c/s2048x3072/988c187d2d3df132a9fd28c1be0ad8d0d015b223.pnj)
